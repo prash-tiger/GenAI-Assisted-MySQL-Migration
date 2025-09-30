@@ -17,3 +17,7 @@ venv/
 *.log
 config.ini
 credentials.json
+
+#test files
+test.py
+test2.py
