@@ -5,9 +5,8 @@ __pycache__/
 venv/
 .env
 
-# Data and output
+# Data 
 /data/*.csv
-/output/
 
 # IDE settings
 .vscode/
