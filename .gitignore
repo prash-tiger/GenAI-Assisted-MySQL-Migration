@@ -1,0 +1,19 @@
+# Python files
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data and output
+/data/*.csv
+/output/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs and configs
+*.log
+config.ini
+credentials.json
